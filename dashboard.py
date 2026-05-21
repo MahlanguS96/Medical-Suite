@@ -4,7 +4,7 @@ import dash
 from dash import dcc, html, Input, Output
 
 # Load Excel file
-df = pd.read_excel("Book1 (Autosaved).xlsx")
+df = pd.read_excel("dataxlsx")
 
 # Calculations
 df["Revenue"] = df["Consultation_Fee"]
@@ -21,6 +21,7 @@ def calculate_kpis(filtered_df):
 
 # Dashboard App
 app = dash.Dash(__name__)
+server = app.server
 
 app.layout = html.Div(style={"backgroundColor":"#0d47a1","color":"white"}, children=[
     html.H1("Financial Risk Management Dashboard - CleanSheet Consulting"),
