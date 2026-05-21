@@ -4,7 +4,7 @@ import dash
 from dash import dcc, html, Input, Output
 
 # Load Excel file
-df = pd.read_excel("dataxlsx")
+df = pd.read_excel("data.xlsx")
 
 # Calculations
 df["Revenue"] = df["Consultation_Fee"]
